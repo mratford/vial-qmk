@@ -7,6 +7,16 @@
 #define DYNAMIC_KEYMAP_LAYER_COUNT 4
 #define DYNAMIC_KEYMAP_MACRO_COUNT 21
 
+// Solid white when the EEPROM is blank (keymap.c sets it again when a new build is flashed)
+#undef RGB_MATRIX_DEFAULT_MODE
+#define RGB_MATRIX_DEFAULT_MODE RGB_MATRIX_SOLID_COLOR
+#undef RGB_MATRIX_DEFAULT_HUE
+#define RGB_MATRIX_DEFAULT_HUE 0
+#undef RGB_MATRIX_DEFAULT_SAT
+#define RGB_MATRIX_DEFAULT_SAT 0
+#undef RGB_MATRIX_DEFAULT_VAL
+#define RGB_MATRIX_DEFAULT_VAL RGB_MATRIX_MAXIMUM_BRIGHTNESS
+
 #define VIAL_KEYBOARD_UID {0x8B, 0x26, 0xD1, 0x9C, 0xDA, 0x15, 0xD4, 0xB4}
 
 // Vial unlock: hold these keys together (only needed to change QK_BOOT from the app)

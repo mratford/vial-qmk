@@ -17,18 +17,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         {HYPR_T(KC_GRV),  KC_1,            KC_2,            KC_3,            KC_4,            KC_5,            KC_6,            KC_7,            KC_8,            KC_9,            KC_0,            KC_MINS,         KC_EQL,          KC_BSPC,         KC_NO,           KC_PGUP},
         {MEH_T(KC_TAB),   KC_Q,            KC_W,            KC_E,            KC_R,            KC_T,            KC_Y,            KC_U,            KC_I,            KC_O,            KC_P,            KC_LBRC,         KC_RBRC,         KC_ENT,          KC_NO,           KC_PGDN},
         {LT(3,KC_ESC),    KC_A,            KC_S,            KC_D,            KC_F,            KC_G,            KC_H,            KC_J,            KC_K,            KC_L,            KC_UNDS,         LT(4,KC_QUOT),   KC_NO,           KC_NUHS,         KC_NO,           KC_HOME},
-        {KC_LSFT,         KC_NUBS,         LGUI_T(KC_Z),    LALT_T(KC_X),    LCTL_T(KC_C),    LSFT_T(KC_V),    KC_B,            KC_N,            RSFT_T(KC_M),    RCTL_T(KC_COMM), RALT_T(KC_DOT),  RGUI_T(KC_QUOT), KC_NO,           KC_RSFT,         KC_UP,           KC_END},
-        {KC_LCTL,         KC_LALT,         KC_LGUI,         KC_NO,           KC_NO,           KC_NO,           LT(2,KC_SPC),    KC_NO,           KC_NO,           KC_NO,           KC_RGUI,         MO(5),           KC_RCTL,         KC_LEFT,         KC_DOWN,         KC_RGHT},
+        {OSM(MOD_LSFT),   KC_NUBS,         LGUI_T(KC_Z),    LALT_T(KC_X),    LCTL_T(KC_C),    LSFT_T(KC_V),    KC_B,            KC_N,            RSFT_T(KC_M),    RCTL_T(KC_COMM), RALT_T(KC_DOT),  RGUI_T(KC_QUOT), KC_NO,           OSM(MOD_RSFT),   KC_UP,           KC_END},
+        {OSM(MOD_LCTL),   OSM(MOD_LALT),   OSM(MOD_LGUI),   KC_NO,           KC_NO,           KC_NO,           LT(2,KC_SPC),    KC_NO,           KC_NO,           KC_NO,           OSM(MOD_RGUI),   MO(5),           OSM(MOD_RCTL),   KC_LEFT,         KC_DOWN,         KC_RGHT},
     },
 
     // PLAIN
     [1] = {
         {KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS},
-        {KC_GRV,  KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_TRNS},
-        {KC_TAB,  KC_Q,    KC_W,    KC_E,    KC_R,    KC_T,    KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,    KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_TRNS},
+        {KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_TRNS},
+        {KC_TRNS, KC_Q,    KC_W,    KC_E,    KC_R,    KC_T,    KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,    KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_TRNS},
         {KC_TRNS, KC_A,    KC_S,    KC_D,    KC_F,    KC_G,    KC_H,    KC_J,    KC_K,    KC_L,    KC_SCLN, KC_TRNS, KC_NO,   KC_TRNS, KC_NO,   KC_TRNS},
-        {KC_TRNS, KC_TRNS, KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,    KC_N,    KC_M,    KC_COMM, KC_DOT,  KC_SLSH, KC_NO,   KC_TRNS, KC_TRNS, KC_TRNS},
-        {KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_NO,   KC_NO,   KC_TRNS, KC_NO,   KC_NO,   KC_NO,   KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS},
+        {KC_LSFT, KC_TRNS, KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,    KC_N,    KC_M,    KC_COMM, KC_DOT,  KC_SLSH, KC_NO,   KC_RSFT, KC_TRNS, KC_TRNS},
+        {KC_LCTL, KC_LALT, KC_LGUI, KC_NO,   KC_NO,   KC_NO,   KC_TRNS, KC_NO,   KC_NO,   KC_NO,   KC_RGUI, KC_TRNS, KC_RCTL, KC_TRNS, KC_TRNS, KC_TRNS},
     },
 
     // SYM - hold Space
@@ -43,12 +43,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     // NAV - hold Caps Lock
     [3] = {
-        {KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS},
-        {KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_TRNS},
-        {KC_TRNS, KC_NO,   KC_UP,   KC_NO,   KC_VOLD, KC_VOLU, KC_HOME, KC_PGDN, KC_PGUP, KC_END,  KC_DEL,  KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_TRNS},
-        {KC_TRNS, KC_LEFT, KC_DOWN, KC_RGHT, KC_MUTE, KC_MPLY, KC_LEFT, KC_DOWN, KC_UP,   KC_RGHT, KC_NO,   KC_TRNS, KC_NO,   KC_TRNS, KC_NO,   KC_TRNS},
-        {KC_TRNS, KC_TRNS, KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, KC_NO,   KC_NO,   KC_RSFT, KC_RCTL, KC_RALT, KC_RGUI, KC_NO,   KC_TRNS, KC_TRNS, KC_TRNS},
-        {KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,   KC_NO,   KC_NO,   KC_TRNS, KC_NO,   KC_NO,   KC_NO,   KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS},
+        {KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS},
+        {KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_NO,               KC_TRNS},
+        {KC_TRNS,             KC_NO,               KC_VOLD,             KC_MUTE,             KC_VOLU,             RGB_TOG,             KC_HOME,             KC_PGDN,             KC_PGUP,             KC_END,              KC_DEL,              KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_NO,               KC_TRNS},
+        {KC_TRNS,             KC_NO,               KC_MPRV,             KC_MPLY,             KC_MNXT,             KC_TAB,              KC_LEFT,             KC_DOWN,             KC_UP,               KC_RGHT,             LALT(KC_BSPC),       KC_TRNS,             KC_NO,               KC_TRNS,             KC_NO,               KC_TRNS},
+        {KC_TRNS,             KC_TRNS,             KC_LGUI,             KC_LALT,             KC_LCTL,             KC_LSFT,             KC_NO,               SGUI(KC_LBRC),       LCTL(LSFT(KC_LBRC)), LCTL(LSFT(KC_RBRC)), SGUI(KC_RBRC),       LGUI(KC_GRV),        KC_NO,               KC_TRNS,             KC_TRNS,             KC_TRNS},
+        {KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_NO,               KC_NO,               KC_NO,               KC_TRNS,             KC_NO,               KC_NO,               KC_NO,               KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS,             KC_TRNS},
     },
 
     // STACK - hold '
@@ -78,7 +78,7 @@ layer_state_t default_layer_state_set_user(layer_state_t state) {
     return 1;
 }
 
-// Vial keeps combos, macros, key overrides and QMK settings in EEPROM and wipes them whenever a new
+// Vial keeps tap dances, combos, macros, key overrides and QMK settings in EEPROM and wipes them whenever a new
 // build is flashed.  Seed them on that first boot so the keyboard works without the Vial app.
 static bool fresh_eeprom = false;
 
@@ -92,10 +92,13 @@ void eeconfig_init_user(void) {   // blank controller, or EEPROM cleared
 
 static void seed_vial_defaults(void) {
     static const vial_combo_entry_t combos[] = {
-        {{ KC_J, KC_K, KC_NO, KC_NO }, KC_ESC},
+        {{ KC_J, KC_L, KC_NO, KC_NO }, KC_ESC},
         {{ LSFT_T(KC_V), RSFT_T(KC_M), KC_NO, KC_NO }, QK_CAPS_WORD_TOGGLE},
-        {{ KC_J, KC_L, KC_NO, KC_NO }, KC_ENT},
+        {{ KC_V, KC_M, KC_NO, KC_NO }, QK_CAPS_WORD_TOGGLE},
+        {{ KC_F, KC_J, KC_NO, KC_NO }, KC_ENT},
         {{ KC_K, KC_L, KC_NO, KC_NO }, KC_BSPC},
+        {{ KC_J, KC_K, KC_NO, KC_NO }, OSM(MOD_LSFT)},
+        {{ KC_S, KC_F, KC_NO, KC_NO }, OSL(2)},
     };
     for (uint8_t i = 0; i < sizeof(combos) / sizeof(combos[0]); i++) dynamic_keymap_set_combo(i, &combos[i]);
 
@@ -141,7 +144,11 @@ static void seed_vial_defaults(void) {
     { uint16_t v = 120; qmk_settings_set(25, &v, sizeof(v)); }
     { uint8_t v = 0; qmk_settings_set(26, &v, sizeof(v)); }
     { uint16_t v = 0; qmk_settings_set(27, &v, sizeof(v)); }
-    vial_init();    // reload combos and overrides from EEPROM
+    // lighting outlives a reflash, so set it here too: solid white
+    rgb_matrix_enable();
+    rgb_matrix_mode(RGB_MATRIX_SOLID_COLOR);
+    rgb_matrix_sethsv(0, 0, RGB_MATRIX_MAXIMUM_BRIGHTNESS);
+    vial_init();    // reload tap dances, combos and overrides from EEPROM
 }
 
 void keyboard_post_init_user(void) {

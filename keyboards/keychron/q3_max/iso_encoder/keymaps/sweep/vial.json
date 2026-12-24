@@ -20,7 +20,12 @@
     {"name": "BT_HST2", "title": "Bluetooth Host 2", "shortName": "BT2"},
     {"name": "BT_HST3", "title": "Bluetooth Host 3", "shortName": "BT3"},
     {"name": "P2P4G", "title": "2.4G Dongle", "shortName": "2.4G"},
-    {"name": "BAT_LVL", "title": "Battery Level", "shortName": "BAT"}
+    {"name": "BAT_LVL", "title": "Battery Level", "shortName": "BAT"},
+    {"name": "ZX_KEYS", "title": "ZX lighting: stripe keys", "shortName": "ZX"},
+    {"name": "ZX_WHITE", "title": "ZX lighting: stripe keys on white", "shortName": "ZX wht"},
+    {"name": "ZX_BOUNCE", "title": "ZX lighting: stripes bounce", "shortName": "ZX bnc"},
+    {"name": "ZX_LEFT", "title": "ZX lighting: stripes loop left", "shortName": "ZX L"},
+    {"name": "ZX_RIGHT", "title": "ZX lighting: stripes loop right", "shortName": "ZX R"}
   ],
   "layouts": {
     "keymap": [
